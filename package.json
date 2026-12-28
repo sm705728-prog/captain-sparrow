@@ -1,0 +1,15 @@
+{
+  "name": "captain-sparrow",
+  "version": "12.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "Captain Sparrow learning assistant \u2014 no login or sign-up"
+}
